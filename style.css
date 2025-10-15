@@ -1,0 +1,147 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+}
+
+li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+nav{
+    text-align: center;
+    padding: 20px 0px;
+}
+nav a{
+    margin: 0px 20px;
+    color: black;
+}
+
+.btn {
+    background-color: blue;
+    font-size: 20px;
+    border-radius: 5px;
+    margin: 15px 0px;
+}
+
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logos {
+    font-size: 30px;
+}
+
+.name h2 {
+    color: gold;
+}
+.name h1{
+    padding: 25px 0px 15px 0px;
+    font-size: 50px;
+    color: blue;
+}
+.me {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    line-height: 30px;
+    font-size: 20px;
+}
+
+.me p {
+    margin-top: 15px;
+}
+.section_title {
+    text-align: center;
+    margin: 10px 0px;
+}
+.name p {
+font-size: 20px;
+}
+
+/* SKILLS */
+.skills_list{
+    width: 450px;
+}
+.skill{
+    border: 1px solid gray;
+    margin-bottom: 10px;
+}
+.skill_name{
+    display: flex;
+    justify-content: space-between;
+}
+.line_box{
+    width: 100%;
+    height: 10px;
+    background-color: gray;
+}
+.line {
+    background-color: blue;
+    height: 10px;
+}
+.html{
+    width: 80%;
+}
+.css{
+    width: 70%;
+}
+.ht{
+    width: 85%;
+}
+.cs{
+    width: 80%;
+}
+.h{
+    width: 90%;
+}
+.skills_container{
+    display: grid;
+    grid-template-columns: auto auto;
+    align-items: center;
+    justify-content: space-between ;
+    column-gap: 80px;
+} 
+.skills_img img{
+    width: 100%;
+}
+.contact_me{
+    display: grid;
+    grid-template-columns: auto;
+    gap: 10px;
+    justify-content: center;
+}
+.icons{
+    text-align: center;
+    font-size: 20px;
+    color: white;
+}
+.p{
+    text-align: center;
+    margin-top: 10px;
+    color: white;
+}
+.section {
+    text-align: center;
+    margin: 10px 0px;
+    color: white;
+}
+footer{
+    background-color: black;
+    text-align: center;
+}
+
+
